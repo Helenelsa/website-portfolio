@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Helen Elsa — UI/UX Designer & Developer</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Instrument+Serif:ital@0;1&family=Syne:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- CURSOR -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+
+  <!-- LOADER -->
+  <div class="loader" id="loader">
+    <div class="loader-text">
+      <span>H</span><span>E</span><span>L</span><span>E</span><span>N</span>
+    </div>
+    <div class="loader-bar"><div class="loader-fill" id="loaderFill"></div></div>
+  </div>
+
+  <!-- ═══════════════════════ NAVBAR ═══════════════════════ -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-left">
+      <div class="nav-logo">
+        <span class="logo-he">HE</span>
+        <div class="logo-lines">
+          <span>Helen</span>
+          <span>Elsa</span>
+        </div>
+      </div>
+    </div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home" class="nav-a">Home</a></li>
+      <li><a href="#about" class="nav-a">About</a></li>
+      <li><a href="#services" class="nav-a">Services</a></li>
+      <li><a href="#experience" class="nav-a">Experience</a></li>
+      <li><a href="#portfolio" class="nav-a">Portfolio</a></li>
+      <li><a href="#contact" class="nav-a">Contact</a></li>
+    </ul>
+    <div class="nav-right">
+      <a href="#cv" class="nav-cv-btn"><i class="fas fa-arrow-down"></i> CV</a>
+      <button class="hamburger" id="hamburger"><span></span><span></span></button>
+    </div>
+  </nav>
+
+  <!-- ═══════════════════════ HOME ═══════════════════════ -->
+  <section id="home" class="hero">
+    <div class="hero-number">01</div>
+    <div class="hero-main">
+      <div class="hero-tag-line">
+        <span class="tag-pill">Available for work</span>
+        <span class="tag-pill">UAE Based</span>
+        <span class="tag-pill">Open to Remote</span>
+      </div>
+      <h1 class="hero-h1">
+        <span class="h1-line line-a">Helen</span>
+        <span class="h1-line line-b"><em>Elsa</em></span>
+      </h1>
+      <div class="hero-role-strip">
+        <div class="strip-inner">
+          <span>UI / UX Designer</span>
+          <span class="strip-dot">◆</span>
+          <span>Frontend Developer</span>
+          <span class="strip-dot">◆</span>
+          <span>Product Thinker</span>
+          <span class="strip-dot">◆</span>
+          <span>UI / UX Designer</span>
+          <span class="strip-dot">◆</span>
+          <span>Frontend Developer</span>
+          <span class="strip-dot">◆</span>
+          <span>Product Thinker</span>
+          <span class="strip-dot">◆</span>
+        </div>
+      </div>
+      <div class="hero-bottom">
+        <p class="hero-desc">I turn complex problems into intuitive digital products. From research to pixel-perfect execution — I own the full design cycle.</p>
+        <div class="hero-ctas">
+          <a href="#portfolio" class="btn-fill">See My Work</a>
+          <a href="#contact" class="btn-bare">Let's Talk <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="hero-side">
+      <div class="hero-img-box">
+        <div class="hero-img-inner"><i class="fas fa-user"></i></div>
+        <div class="hero-img-label">UI / UX + Frontend</div>
+      </div>
+      <div class="hero-side-stats">
+        <div class="side-stat"><span class="s-num">4+</span><span class="s-lbl">Years</span></div>
+        <div class="side-stat"><span class="s-num">25+</span><span class="s-lbl">Projects</span></div>
+        <div class="side-stat"><span class="s-num">18+</span><span class="s-lbl">Clients</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════ ABOUT ═══════════════════════ -->
+  <section id="about" class="section about-sec">
+    <div class="sec-number">02</div>
+    <div class="container">
+      <div class="about-layout">
+        <div class="about-left reveal">
+          <p class="eyebrow">About Me</p>
+          <h2 class="about-h2">Design is not<br>how it <em>looks</em> —<br>it's how it <em>works.</em></h2>
+          <blockquote class="about-quote">— Steve Jobs (and Helen agrees 100%)</blockquote>
+        </div>
+        <div class="about-right reveal">
+          <p>Hi — I'm Helen Elsa, a UI/UX Designer and Frontend Developer with 4+ years of crafting products that feel effortless to use. I'm obsessed with the intersection of psychology, design, and code.</p>
+          <p>I've worked across fintech, healthcare, and e-commerce — always pushing for solutions that are both visually compelling and functionally robust. I don't just hand off designs; I build them too.</p>
+          <div class="about-grid-chips">
+            <div class="about-chip"><i class="fas fa-pen-nib"></i><span>Design Thinking</span></div>
+            <div class="about-chip"><i class="fas fa-code"></i><span>Clean Code</span></div>
+            <div class="about-chip"><i class="fas fa-users"></i><span>User Research</span></div>
+            <div class="about-chip"><i class="fas fa-bolt"></i><span>Fast Delivery</span></div>
+            <div class="about-chip"><i class="fas fa-globe"></i><span>Remote Ready</span></div>
+            <div class="about-chip"><i class="fas fa-star"></i><span>5★ Reviews</span></div>
+          </div>
+          <div class="about-facts">
+            <div class="fact"><span class="fact-val">B.Sc.</span><span class="fact-lbl">Computer Science</span></div>
+            <div class="fact-div"></div>
+            <div class="fact"><span class="fact-val">Google</span><span class="fact-lbl">UX Certified</span></div>
+            <div class="fact-div"></div>
+            <div class="fact"><span class="fact-val">UAE</span><span class="fact-lbl">Based</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════ SERVICES ═══════════════════════ -->
+  <section id="services" class="section services-sec">
+    <div class="sec-number">03</div>
+    <div class="container">
+      <div class="sec-header reveal">
+        <p class="eyebrow">What I Do</p>
+        <h2>Services</h2>
+      </div>
+      <div class="services-list">
+        <div class="svc-row reveal">
+          <div class="svc-num">01</div>
+          <div class="svc-body">
+            <h3>UI / UX Design</h3>
+            <p>End-to-end product design — from discovery workshops and user research to wireframes, prototypes, and polished high-fidelity interfaces in Figma.</p>
+          </div>
+          <div class="svc-tags"><span>Figma</span><span>Research</span><span>Prototyping</span></div>
+          <div class="svc-arrow"><i class="fas fa-arrow-right"></i></div>
+        </div>
+        <div class="svc-row reveal">
+          <div class="svc-num">02</div>
+          <div class="svc-body">
+            <h3>Frontend Development</h3>
+            <p>Translating designs into fast, responsive, accessible web applications. I write HTML, CSS, and JavaScript that performs as beautifully as it looks.</p>
+          </div>
+          <div class="svc-tags"><span>React</span><span>HTML/CSS</span><span>JavaScript</span></div>
+          <div class="svc-arrow"><i class="fas fa-arrow-right"></i></div>
+        </div>
+        <div class="svc-row reveal">
+          <div class="svc-num">03</div>
+          <div class="svc-body">
+            <h3>Mobile App Design</h3>
+            <p>Platform-native mobile experiences for iOS and Android — from concept to interactive prototype, following the latest HIG and Material Design guidelines.</p>
+          </div>
+          <div class="svc-tags"><span>iOS</span><span>Android</span><span>Adobe XD</span></div>
+          <div class="svc-arrow"><i class="fas fa-arrow-right"></i></div>
+        </div>
+        <div class="svc-row reveal">
+          <div class="svc-num">04</div>
+          <div class="svc-body">
+            <h3>Brand & Visual Identity</h3>
+            <p>Logo systems, typography, color palettes, and brand guidelines that give businesses a distinctive, memorable visual language across all touchpoints.</p>
+          </div>
+          <div class="svc-tags"><span>Logo</span><span>Typography</span><span>Brand Kit</span></div>
+          <div class="svc-arrow"><i class="fas fa-arrow-right"></i></div>
+        </div>
+        <div class="svc-row reveal">
+          <div class="svc-num">05</div>
+          <div class="svc-body">
+            <h3>Design Systems</h3>
+            <p>Scalable component libraries, design tokens, and documentation that help engineering and design teams ship consistently at speed.</p>
+          </div>
+          <div class="svc-tags"><span>Components</span><span>Tokens</span><span>Storybook</span></div>
+          <div class="svc-arrow"><i class="fas fa-arrow-right"></i></div>
+        </div>
+        <div class="svc-row reveal">
+          <div class="svc-num">06</div>
+          <div class="svc-body">
+            <h3>UX Audit & Consulting</h3>
+            <p>Deep-dive heuristic evaluations of existing products. I identify friction points, prioritise improvements, and deliver a clear actionable roadmap.</p>
+          </div>
+          <div class="svc-tags"><span>Audit</span><span>Analysis</span><span>Strategy</span></div>
+          <div class="svc-arrow"><i class="fas fa-arrow-right"></i></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════ EXPERIENCE ═══════════════════════ -->
+  <section id="experience" class="section exp-sec">
+    <div class="sec-number">04</div>
+    <div class="container">
+      <div class="sec-header reveal">
+        <p class="eyebrow">My Journey</p>
+        <h2>Experience</h2>
+      </div>
+      <div class="exp-layout">
+        <div class="exp-col">
+          <p class="exp-col-title">Work</p>
+          <div class="exp-card reveal">
+            <div class="exp-card-year">2023 — Now</div>
+            <h4>Freelance UI/UX Designer</h4>
+            <span class="exp-place">Self-Employed · UAE</span>
+            <p>Delivered 25+ digital products across fintech, health, and retail sectors globally. Maintained 5-star ratings on all platforms.</p>
+            <div class="exp-tags"><span>Design</span><span>Dev</span><span>Strategy</span></div>
+          </div>
+          <div class="exp-card reveal">
+            <div class="exp-card-year">2022 — 2023</div>
+            <h4>UI/UX Designer</h4>
+            <span class="exp-place">NovaTech Solutions · Dubai</span>
+            <p>Led the redesign of a B2B SaaS platform serving 50,000+ users. Reduced task completion time by 42% post-launch.</p>
+            <div class="exp-tags"><span>SaaS</span><span>B2B</span><span>Figma</span></div>
+          </div>
+          <div class="exp-card reveal">
+            <div class="exp-card-year">2021 — 2022</div>
+            <h4>Frontend Developer Intern</h4>
+            <span class="exp-place">Pixel Studio · Abu Dhabi</span>
+            <p>Built responsive landing pages and React components for 12 client projects. Improved Lighthouse scores by an average of 28 points.</p>
+            <div class="exp-tags"><span>React</span><span>CSS</span><span>Performance</span></div>
+          </div>
+        </div>
+        <div class="exp-col">
+          <p class="exp-col-title">Education & Awards</p>
+          <div class="exp-card reveal">
+            <div class="exp-card-year">2020 — 2024</div>
+            <h4>B.Sc. Computer Science</h4>
+            <span class="exp-place">University of Sharjah · UAE</span>
+            <p>Specialised in Human-Computer Interaction. Dean's List for 4 semesters. Led the UX Design Club.</p>
+            <div class="exp-tags"><span>HCI</span><span>Dean's List</span></div>
+          </div>
+          <div class="exp-card reveal">
+            <div class="exp-card-year">2023</div>
+            <h4>Google UX Design Certificate</h4>
+            <span class="exp-place">Coursera · Online</span>
+            <p>Completed the 7-course professional program covering the full UX design process, from empathising to prototyping.</p>
+            <div class="exp-tags"><span>Certified</span><span>Google</span></div>
+          </div>
+          <div class="exp-card reveal award-card">
+            <div class="exp-card-year">2023</div>
+            <h4>🏆 Best Product Design</h4>
+            <span class="exp-place">UAE National Student Hackathon</span>
+            <p>Won first place in the product design track for an AI-powered accessibility tool for visually impaired users.</p>
+            <div class="exp-tags"><span>Award</span><span>Accessibility</span></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Skills -->
+      <div class="skills-block reveal">
+        <p class="eyebrow" style="margin-bottom:32px;">Technical Proficiency</p>
+        <div class="skills-bars-grid">
+          <div class="skb"><div class="skb-top"><span>Figma / Adobe XD</span><span>96%</span></div><div class="skb-track"><div class="skb-fill" data-w="96"></div></div></div>
+          <div class="skb"><div class="skb-top"><span>User Research</span><span>90%</span></div><div class="skb-track"><div class="skb-fill" data-w="90"></div></div></div>
+          <div class="skb"><div class="skb-top"><span>HTML / CSS</span><span>92%</span></div><div class="skb-track"><div class="skb-fill" data-w="92"></div></div></div>
+          <div class="skb"><div class="skb-top"><span>Prototyping</span><span>94%</span></div><div class="skb-track"><div class="skb-fill" data-w="94"></div></div></div>
+          <div class="skb"><div class="skb-top"><span>JavaScript</span><span>82%</span></div><div class="skb-track"><div class="skb-fill" data-w="82"></div></div></div>
+          <div class="skb"><div class="skb-top"><span>React.js</span><span>78%</span></div><div class="skb-track"><div class="skb-fill" data-w="78"></div></div></div>
+          <div class="skb"><div class="skb-top"><span>Tailwind CSS</span><span>88%</span></div><div class="skb-track"><div class="skb-fill" data-w="88"></div></div></div>
+          <div class="skb"><div class="skb-top"><span>Brand Design</span><span>85%</span></div><div class="skb-track"><div class="skb-fill" data-w="85"></div></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════ PORTFOLIO ═══════════════════════ -->
+  <section id="portfolio" class="section port-sec">
+    <div class="sec-number">05</div>
+    <div class="container">
+      <div class="sec-header reveal">
+        <p class="eyebrow">Selected Work</p>
+        <h2>Portfolio</h2>
+      </div>
+      <div class="port-filter reveal">
+        <button class="pf-btn active" data-f="all">All</button>
+        <button class="pf-btn" data-f="ux">UI/UX</button>
+        <button class="pf-btn" data-f="dev">Dev</button>
+        <button class="pf-btn" data-f="mobile">Mobile</button>
+        <button class="pf-btn" data-f="brand">Brand</button>
+      </div>
+      <div class="port-grid" id="portGrid">
+
+        <div class="port-card card-wide reveal" data-cat="ux dev">
+          <div class="port-img" style="background:linear-gradient(135deg,#0a0a0a,#1a2a1a);">
+            <span class="port-emoji">📊</span>
+            <div class="port-ov"><a href="#" class="btn-fill sm">View Case Study</a></div>
+          </div>
+          <div class="port-meta">
+            <div class="port-cat-tag">SaaS · UI/UX + Dev</div>
+            <h4>FinFlow Analytics</h4>
+            <p>B2B financial dashboard redesign — reduced cognitive load by 60% through progressive disclosure and smart defaults.</p>
+            <div class="port-tech"><span>Figma</span><span>React</span><span>D3.js</span></div>
+          </div>
+        </div>
+
+        <div class="port-card reveal" data-cat="mobile ux">
+          <div class="port-img" style="background:linear-gradient(135deg,#0f1117,#1a0a2e);">
+            <span class="port-emoji">🧠</span>
+            <div class="port-ov"><a href="#" class="btn-fill sm">View Case Study</a></div>
+          </div>
+          <div class="port-meta">
+            <div class="port-cat-tag">Mobile · UI/UX</div>
+            <h4>MindSpace App</h4>
+            <p>Mental wellness mobile app with calm UX patterns and personalised daily check-ins.</p>
+            <div class="port-tech"><span>Adobe XD</span><span>iOS</span></div>
+          </div>
+        </div>
+
+        <div class="port-card reveal" data-cat="dev">
+          <div class="port-img" style="background:linear-gradient(135deg,#111a11,#0a1f0a);">
+            <span class="port-emoji">🛒</span>
+            <div class="port-ov"><a href="#" class="btn-fill sm">View Case Study</a></div>
+          </div>
+          <div class="port-meta">
+            <div class="port-cat-tag">E-Commerce · Dev</div>
+            <h4>GreenLeaf Store</h4>
+            <p>Sustainable fashion storefront built in React with 99 Lighthouse performance score.</p>
+            <div class="port-tech"><span>React</span><span>CSS</span></div>
+          </div>
+        </div>
+
+        <div class="port-card reveal" data-cat="brand">
+          <div class="port-img" style="background:linear-gradient(135deg,#1a0e00,#2e1a00);">
+            <span class="port-emoji">☕</span>
+            <div class="port-ov"><a href="#" class="btn-fill sm">View Case Study</a></div>
+          </div>
+          <div class="port-meta">
+            <div class="port-cat-tag">Brand Identity</div>
+            <h4>Roast & Co.</h4>
+            <p>Full brand identity for a specialty coffee chain — logo, packaging, and digital kit.</p>
+            <div class="port-tech"><span>Illustrator</span><span>Branding</span></div>
+          </div>
+        </div>
+
+        <div class="port-card card-wide reveal" data-cat="ux mobile">
+          <div class="port-img" style="background:linear-gradient(135deg,#0a0f1a,#101a2e);">
+            <span class="port-emoji">🏥</span>
+            <div class="port-ov"><a href="#" class="btn-fill sm">View Case Study</a></div>
+          </div>
+          <div class="port-meta">
+            <div class="port-cat-tag">HealthTech · UI/UX</div>
+            <h4>CareLink Patient Portal</h4>
+            <p>Hospital patient portal redesign — improved task success rate from 58% to 91% through usability testing iterations.</p>
+            <div class="port-tech"><span>Figma</span><span>Research</span><span>Testing</span></div>
+          </div>
+        </div>
+
+        <div class="port-card reveal" data-cat="dev ux">
+          <div class="port-img" style="background:linear-gradient(135deg,#1a1400,#2e2400);">
+            <span class="port-emoji">🎓</span>
+            <div class="port-ov"><a href="#" class="btn-fill sm">View Case Study</a></div>
+          </div>
+          <div class="port-meta">
+            <div class="port-cat-tag">EdTech · Dev</div>
+            <h4>StudyNest LMS</h4>
+            <p>Learning management system frontend built with React and Tailwind for a UAE university.</p>
+            <div class="port-tech"><span>React</span><span>Tailwind</span></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════ CONTACT ═══════════════════════ -->
+  <section id="contact" class="section contact-sec">
+    <div class="sec-number">06</div>
+    <div class="container">
+      <div class="contact-layout">
+        <div class="contact-left reveal">
+          <p class="eyebrow">Get In Touch</p>
+          <h2 class="contact-h2">Let's build<br>something<br><em>great.</em></h2>
+          <p class="contact-sub">Available for freelance, full-time roles and consultancy. Response within 24 hours guaranteed.</p>
+          <div class="c-list">
+            <a href="mailto:helen.elsa@email.com" class="c-row">
+              <div class="c-ic"><i class="fas fa-envelope"></i></div>
+              <div><strong>Email</strong><span>helen.elsa@email.com</span></div>
+              <i class="fas fa-arrow-up-right c-ext"></i>
+            </a>
+            <a href="tel:+971501234568" class="c-row">
+              <div class="c-ic"><i class="fas fa-phone"></i></div>
+              <div><strong>Phone</strong><span>+971 50 123 4568</span></div>
+              <i class="fas fa-arrow-up-right c-ext"></i>
+            </a>
+            <div class="c-row">
+              <div class="c-ic"><i class="fas fa-map-marker-alt"></i></div>
+              <div><strong>Location</strong><span>Sharjah, UAE — Remote Friendly</span></div>
+            </div>
+          </div>
+          <div class="contact-socials">
+            <a href="#" class="csoc" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" class="csoc" aria-label="Behance"><i class="fab fa-behance"></i></a>
+            <a href="#" class="csoc" aria-label="Dribbble"><i class="fab fa-dribbble"></i></a>
+            <a href="#" class="csoc" aria-label="GitHub"><i class="fab fa-github"></i></a>
+          </div>
+        </div>
+        <div class="contact-right reveal">
+          <form class="contact-form" id="contactForm" novalidate>
+            <div class="cf-row">
+              <div class="cf-group">
+                <input type="text" id="fname" placeholder=" " required />
+                <label for="fname">First Name</label>
+              </div>
+              <div class="cf-group">
+                <input type="text" id="lname" placeholder=" " required />
+                <label for="lname">Last Name</label>
+              </div>
+            </div>
+            <div class="cf-group">
+              <input type="email" id="email" placeholder=" " required />
+              <label for="email">Email Address</label>
+            </div>
+            <div class="cf-group">
+              <select id="service" required>
+                <option value="" disabled selected></option>
+                <option>UI/UX Design</option>
+                <option>Frontend Development</option>
+                <option>Mobile App Design</option>
+                <option>Brand Identity</option>
+                <option>Design System</option>
+                <option>UX Audit</option>
+                <option>General Inquiry</option>
+              </select>
+              <label for="service" class="select-label">Service Needed</label>
+            </div>
+            <div class="cf-group">
+              <textarea id="msg" rows="5" placeholder=" " required></textarea>
+              <label for="msg">Your Message</label>
+            </div>
+            <button type="submit" class="btn-fill form-submit" id="formSubmit">
+              <span>Send Message</span>
+              <i class="fas fa-paper-plane"></i>
+            </button>
+            <div class="form-success" id="formSuccess">
+              <i class="fas fa-check-circle"></i> Message sent! I'll reply within 24 hours.
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════ CV ═══════════════════════ -->
+  <section id="cv" class="section cv-sec">
+    <div class="container">
+      <div class="cv-layout reveal">
+        <div class="cv-left">
+          <p class="eyebrow">Curriculum Vitae</p>
+          <h2>Download<br>My CV</h2>
+          <p>A full overview of my experience, skills, education, and achievements — everything you need to make a decision.</p>
+          <button class="btn-fill cv-dl-btn" id="cvDlBtn">
+            <i class="fas fa-download"></i> Download CV (PDF)
+          </button>
+          <p class="cv-note">PDF · 2 pages · Updated 2025</p>
+        </div>
+        <div class="cv-right">
+          <div class="cv-preview">
+            <div class="cv-prev-header">
+              <div class="cv-prev-avatar"><i class="fas fa-user"></i></div>
+              <div>
+                <div class="cv-prev-name">Helen Elsa</div>
+                <div class="cv-prev-role">UI/UX Designer & Frontend Developer</div>
+              </div>
+            </div>
+            <div class="cv-prev-body">
+              <div class="cv-prev-row"><span class="cv-prev-label">Email</span><span>helen.elsa@email.com</span></div>
+              <div class="cv-prev-row"><span class="cv-prev-label">Location</span><span>Sharjah, UAE</span></div>
+              <div class="cv-prev-row"><span class="cv-prev-label">Experience</span><span>4+ Years</span></div>
+              <div class="cv-prev-row"><span class="cv-prev-label">Education</span><span>B.Sc. Computer Science</span></div>
+              <div class="cv-prev-row"><span class="cv-prev-label">Languages</span><span>English · Arabic</span></div>
+              <div class="cv-prev-row"><span class="cv-prev-label">Availability</span><span>Immediate</span></div>
+            </div>
+            <div class="cv-prev-skills">
+              <span>Figma</span><span>React</span><span>HTML/CSS</span><span>Research</span><span>Branding</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════ FOOTER ═══════════════════════ -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <div class="nav-logo" style="margin-bottom:12px;">
+          <span class="logo-he">HE</span>
+          <div class="logo-lines"><span>Helen</span><span>Elsa</span></div>
+        </div>
+        <p>UI/UX Designer & Frontend Developer<br>Sharjah, UAE</p>
+      </div>
+      <div class="footer-mid">
+        <a href="#home">Home</a><a href="#about">About</a>
+        <a href="#services">Services</a><a href="#experience">Experience</a>
+        <a href="#portfolio">Portfolio</a><a href="#contact">Contact</a>
+      </div>
+      <div class="footer-right">
+        <a href="#" class="csoc"><i class="fab fa-linkedin-in"></i></a>
+        <a href="#" class="csoc"><i class="fab fa-behance"></i></a>
+        <a href="#" class="csoc"><i class="fab fa-dribbble"></i></a>
+        <a href="#" class="csoc"><i class="fab fa-github"></i></a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2025 Helen Elsa — All Rights Reserved</span>
+      <span>Designed & Developed by Helen Elsa</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
